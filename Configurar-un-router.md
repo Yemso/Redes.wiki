@@ -1,9 +1,9 @@
 ### Entra a la terminal del dispositivo que se encuentre conectado al switch por un cable de consola
 **Para configurar el switch necesitas entrar al modo privilegiado con el comando:**
-->enable
+_->enable_
 
 **Entra al modo de configuración global con el comando:**
-->configure terminal
+_->configure terminal_
 
 
 
