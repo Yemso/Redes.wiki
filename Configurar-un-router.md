@@ -5,10 +5,12 @@ _->enable_
 **Entra al modo de configuración global con el comando:**
 _->configure terminal_
 
+**Evitar que se traduzca algo como hostnames**
+_->Switch(config)#no ip domain-lookup_
 
+**Cambiar el nombre al Switch**
+_Switch(config)#hostname `Nombre` _
 
-Switch(config)#no ip domain-lookup 
-Switch(config)#hostname R1 
 R1(config)#banner motd # Authorized Access Only #
 R1(config)#line console 0
 R1(config-line)#password cisco
