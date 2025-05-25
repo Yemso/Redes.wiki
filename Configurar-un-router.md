@@ -29,10 +29,10 @@
 
 (El vty se utiliza para acceder a dispositivos de forma remota, ponemos el 0 y el 4 ya que es el rango de lineas que queremos configurar simultaneamente, siendo este de la linea 0 a la linea 4)
 
-*Establecer contraseña para acceder al dispositivo:**
+**Establecer contraseña para acceder al dispositivo:**
 ->R1(config-line)#_password `Contraseña`_
 
-**Activar la solicitud de contraseña**
+**Activar la solicitud de contraseña:**
 ->R1(config-line)#_login_
 
 R1(config-line)#transport input telnet
