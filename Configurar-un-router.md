@@ -18,11 +18,16 @@
 **Entrar a la configuración de consola:**
 ->R1(config)#_line console 0_
 
+**Establecer contraseña para acceder a consola:**
+->R1(config-line)#_password `Contraseña`_
 
-R1(config-line)#password cisco
-R1(config-line)#login
-R1(config-line)#exit
-R1(config)#line vty 0 4
+**Activar la solicitud de contraseña**
+->R1(config-line)#_login_
+
+**Enter the configuration mode of the Virtual Teletype(vty):**
+->R1(config)#_line vty 0 4_
+
+(El vty se utiliza para acceder a dispositivos de forma remota, ponemos el 0 y el 4 ya que es el rango de lineas que queremos configurar simultaneamente, siendo este de la linea 0 a la linea 4)
 R1(config-line)#password cisco
 R1(config-line)#login
 R1(config-line)#transport input telnet
