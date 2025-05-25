@@ -1,20 +1,24 @@
 ### Entra a la terminal del dispositivo que se encuentre conectado al switch por un cable de consola
 **Para configurar el switch necesitas entrar al modo privilegiado con el comando:**
-_->enable_
+->_enable_
 
 **Entra al modo de configuración global con el comando:**
-_->configure terminal_
+->_configure terminal_
 
 **Evitar que se traduzca algo como hostnames**
-_->Switch(config)#no ip domain-lookup_
+->Switch(config)#_no ip domain-lookup_
 
 **Cambiar el nombre al Switch:**
-_->Switch(config)#hostname `Nombre`_
+->Switch(config)#_hostname `Nombre`_
 
 **Añadir mensaje del día:**
-_->R1(config)#banner motd # `Mensaje` #_
+->R1(config)#_banner motd # `Mensaje` #_
+(Motd stands for Message of the day)
 
-R1(config)#line console 0
+**Entrar a la configuración de consola:**
+->R1(config)#_line console 0_
+
+
 R1(config-line)#password cisco
 R1(config-line)#login
 R1(config-line)#exit
