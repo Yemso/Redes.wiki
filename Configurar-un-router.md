@@ -24,12 +24,17 @@
 **Activar la solicitud de contraseña**
 ->R1(config-line)#_login_
 
-**Enter the configuration mode of the Virtual Teletype(vty):**
+**Entrar al modo de configuración del Virtual Teletype(vty):**
 ->R1(config)#_line vty 0 4_
 
 (El vty se utiliza para acceder a dispositivos de forma remota, ponemos el 0 y el 4 ya que es el rango de lineas que queremos configurar simultaneamente, siendo este de la linea 0 a la linea 4)
-R1(config-line)#password cisco
-R1(config-line)#login
+
+*Establecer contraseña para acceder al dispositivo:**
+->R1(config-line)#_password `Contraseña`_
+
+**Activar la solicitud de contraseña**
+->R1(config-line)#_login_
+
 R1(config-line)#transport input telnet
 R1(config-line)#exit
 R1(config)#enable secret class
