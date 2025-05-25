@@ -8,10 +8,12 @@ _->configure terminal_
 **Evitar que se traduzca algo como hostnames**
 _->Switch(config)#no ip domain-lookup_
 
-**Cambiar el nombre al Switch**
+**Cambiar el nombre al Switch:**
 _->Switch(config)#hostname `Nombre`_
 
-R1(config)#banner motd # Authorized Access Only #
+**Añadir mensaje del día:**
+_->R1(config)#banner motd # `Mensaje` #_
+
 R1(config)#line console 0
 R1(config-line)#password cisco
 R1(config-line)#login
