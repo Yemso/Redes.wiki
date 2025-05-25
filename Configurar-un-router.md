@@ -13,7 +13,7 @@
 
 **Añadir mensaje del día:**
 ->R1(config)#_banner motd # `Mensaje` #_
-(Motd stands for **M**essage **o**f **t**he **d**ay)
+(**motd** stands for **m**essage **o**f **t**he **d**ay)
 
 **Entrar a la configuración de consola:**
 ->R1(config)#_line console 0_
