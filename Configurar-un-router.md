@@ -9,7 +9,7 @@ _->configure terminal_
 _->Switch(config)#no ip domain-lookup_
 
 **Cambiar el nombre al Switch**
-_Switch(config)#hostname `Nombre` _
+_->Switch(config)#hostname `Nombre`_
 
 R1(config)#banner motd # Authorized Access Only #
 R1(config)#line console 0
